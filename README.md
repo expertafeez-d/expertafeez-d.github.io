@@ -1,30 +1,23 @@
-# Lex Logistics
+# Afeez Oladimeji — Minimal Portfolio
 
-Compare couriers by price and book a delivery. Built with Next.js and Supabase.
+A responsive, static portfolio website for showcasing software development and data-analysis work.
 
-## Run it on your computer
-1. Install Node.js (LTS) from nodejs.org.
-2. Copy `.env.local.example` to `.env.local` and fill in every value.
-3. Run `supabase.sql` once in Supabase's SQL Editor.
-4. In this folder run `npm install`, then `npm run dev`.
-5. Open http://localhost:3000
+## Before publishing
+1. Open `index.html`.
+2. Replace `YOUR_EMAIL@example.com` with your professional email address.
+3. Replace the LinkedIn and Fiverr homepage links with your actual profile URLs.
+4. Review the project descriptions and add real screenshots or a verified live demo when available.
+5. Confirm that all contact details are correct.
 
-## Put it online
-Push this folder to GitHub, import it in Vercel, and add the same settings from `.env.local`
-under Settings > Environment Variables (mark keys and secrets as Secret).
+## Preview locally
+Open `index.html` in a browser.
 
-## Where things are
-- `app/page.js`            landing page
-- `app/book/page.js`       the booking steps
-- `app/api/quotes`         asks every courier for a price and signs the quotes
-- `app/api/book`           checks the signed quote and saves the booking
-- `app/api/places`         address suggestions (Geoapify)
-- `lib/site.js`            your phone numbers, email, social links, About text
-- `lib/prices.js`          sample rate cards (server only)
-- `lib/couriers/`          one adapter per courier; add API couriers here
-- `lib/zones.js`           Nigerian states and zones
-- `public/logo.svg`        logo
+## Publish with GitHub Pages
+1. Create a new public repository on GitHub, for example `afeez-portfolio`.
+2. Upload the contents of this folder (not the ZIP file itself).
+3. In the repository, open Settings → Pages.
+4. Under Build and deployment, select Deploy from a branch.
+5. Select `main` and `/ (root)`, then Save.
+6. GitHub will provide the published website URL.
 
-## Adding a courier that has an API
-Copy `lib/couriers/example-api.js`, fill in their endpoints and field names, add their key to
-`.env.local` and Vercel, then add the adapter to the list in `lib/couriers/index.js`.
+This is a static site and does not require Node.js or a backend.
